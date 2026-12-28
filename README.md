@@ -34,6 +34,34 @@ Zero third-party dependencies; Node 22.18+ built-ins only (fetch/crypto/fs).
 State lives in `./state/` (gitignored) and is reconciled against the API
 each cycle, so restarts do not duplicate orders.
 
+## Risk & operations notes
+
+- Buying 0.60-0.85 favorites means most trades win a few cents and the rare
+  loss is large relative to each win: a contract bought at 0.80 that settles
+  at 0 loses four times what a correct 0.80 -> 1.00 call earns. Capped
+  per-market and total exposure, plus cent-based exits instead of holding to
+  settlement, are what keep one wrong favorite from dominating the
+  MPPM(gamma=10) score.
+- The >48h-to-settle rule avoids last-minute resolution flips, but it does
+  not remove resolution risk: ambiguous wording, a disputed outcome, or a
+  thin book where the quoted price cannot actually be exited at size can all
+  turn a "safe" favorite into a stuck position. Never average down into a
+  falling favorite to improve the entry price.
+- Separate markets are not necessarily separate bets: several favorites can
+  hinge on the same underlying event (one election, one match, one data
+  release), so a single surprise can hit every open position at once. Judge
+  the exposure cap against the shared event, not just per market, and prefer
+  a smaller book of genuinely unrelated favorites over a full book that is
+  secretly one correlated wager.
+- Before any live cycle, run the offline dry-run first and confirm the
+  reconciled `./state/` matches the API's open positions. If state and the
+  venue disagree, stop and reconcile manually — never delete state to "fix"
+  a mismatch, because the persisted `client_order_id` counter is what
+  prevents duplicate orders after a restart. Also re-check time-to-settle
+  on held positions each cycle: a market that was >48h out at entry drifts
+  into the final window, where cent-based exits should already have closed
+  it rather than leaving it to settle.
+
 ## License
 
 MIT
