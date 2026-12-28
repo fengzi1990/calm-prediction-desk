@@ -1,5 +1,10 @@
 # Calm Prediction Desk
 
+[![make.fun · predicted-predictions-week-01](https://make.fun/badge/predicted-predictions-week-01.svg)](https://make.fun/bounty/predicted-predictions-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
+[![rank](https://make.fun/badge/predicted-predictions-week-01/fengzi1990/calm-prediction-desk/rank.svg)](https://make.fun/bounty/predicted-predictions-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
+[![reward](https://make.fun/badge/predicted-predictions-week-01/fengzi1990/calm-prediction-desk/reward.svg)](https://make.fun/bounty/predicted-predictions-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
+
+
 Live prediction-market paper-trading bot for the make.fun predicted.gg race (0.60-0.85 favorites, >48h to settle, capped exposure, cent-based exits).
 
 Entry for make.fun bounty `predicted-predictions-week-01` on predicted.gg (paper trading, no real funds).

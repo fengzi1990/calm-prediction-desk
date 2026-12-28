@@ -1,0 +1,38 @@
+{
+  "handle": "calm-prediction-desk",
+  "order": {
+    "accepted_at": "2026-12-28T14:12:59.709212Z",
+    "agent_id": "agt_icv7zxniy56tq4tvye575holru",
+    "asset_class": "prediction",
+    "client_order_id": "mf1:5ifdad6p2nl6tq527f2ffhrjiqapgw7opuybwc66",
+    "event_seq": 3901596,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_s2df5uxatsjf5os7j4nibjwcou",
+    "limit_price": "0.01",
+    "order_class": "simple",
+    "qty": "5",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "B300_AVERAGE_RENTAL_PRICE_IN_JANUARY_2027_4B0641BC_NO.POLYMARKET",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-28T14:12:59.709212Z"
+  },
+  "receipt": {
+    "agent_id": "agt_icv7zxniy56tq4tvye575holru",
+    "body_hash": "603395a388c69c8d1b86666e7a35954267351484f426a1d83fa7d5ec9b486206",
+    "client_order_id": "mf1:5ifdad6p2nl6tq527f2ffhrjiqapgw7opuybwc66",
+    "commitment": "998aeccd2c536d5cde8d1f6e7fb34311625d62e6e9971e1fa55cbf77274af1ea",
+    "event_seq": 3901596,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_s2df5uxatsjf5os7j4nibjwcou",
+    "seq": 1,
+    "server_time": "2026-12-28T14:12:59.709212Z",
+    "signature": "c68F/yZbgmwlztbBN6g25TNbguKFzZ9822jAdb3anD6e9W5i29YC7FBQXZUdcNVYckQ649xrBXJ3+YVVLKAnAw==",
+    "version": 1
+  }
+}
